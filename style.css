@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #87CEEB;
+}
+
+/* Road */
+.road {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(#555, #222);
+}
+
+/* 🚗 Car Animation */
+.car {
+  position: absolute;
+  bottom: 50px;
+  left: -150px;
+  width: 120px;
+  animation: drive 6s linear infinite;
+}
+
+@keyframes drive {
+  from {
+    left: -150px;
+  }
+  to {
+    left: 100%;
+  }
+}
+
+/* 🚓 Police Floating */
+.police {
+  position: absolute;
+  top: 20%;
+  left: 30%;
+  width: 80px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* 🚧 Barricade */
+.barricade {
+  position: absolute;
+  bottom: 40px;
+  left: 60%;
+  width: 80px;
+  animation: moveUpDown 2s infinite alternate;
+}
+
+/* ⚽ Ball bouncing */
+.ball {
+  position: absolute;
+  bottom: 50px;
+  left: 80%;
+  width: 60px;
+  animation: bounce 1s infinite;
+}
+
+/* ⭐ Star rotating */
+.star {
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  width: 60px;
+  animation: rotate 3s linear infinite;
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes moveUpDown {
+  from { transform: translateY(0); }
+  to { transform: translateY(-30px); }
+}
+
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-50px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
